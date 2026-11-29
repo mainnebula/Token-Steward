@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-28T19:51:21Z",
+  "updated_at": "2026-11-29T06:55:46Z",
   "issue_count": 200,
   "languages": [
     "Go",
@@ -3209,6 +3209,48 @@
         "impact": 0.75,
         "confidence": 0.94,
         "effort": 0.6
+      }
+    },
+    {
+      "repo": "clipy-recorder/clipy",
+      "number": 228,
+      "title": "Troubleshooting section in CONTRIBUTING for setup failures",
+      "url": "https://github.com/clipy-recorder/clipy/issues/228",
+      "created_at": "2026-11-28T10:37:54Z",
+      "labels": [
+        "documentation",
+        "good first issue",
+        "tier: easy",
+        "needs: any-os",
+        "area: docs"
+      ],
+      "language": "Rust",
+      "stars": 614,
+      "comment_count": 10,
+      "age_days": 0,
+      "is_bug": false,
+      "is_feature": false,
+      "category": "documentation",
+      "surface": "bugfix",
+      "has_contributing": true,
+      "has_ci": true,
+      "llm_receptivity": 0.7,
+      "action": "review",
+      "pr": {
+        "author": {
+          "login": "AninditaGarai"
+        },
+        "number": 264,
+        "state": "OPEN",
+        "title": "docs: Add contributor troubleshooting guide",
+        "url": "https://github.com/clipy-recorder/clipy/pull/264"
+      },
+      "score": 0.74,
+      "score_breakdown": {
+        "reach": 0.5,
+        "impact": 0.65,
+        "confidence": 0.91,
+        "effort": 0.8
       }
     },
     {
@@ -7367,50 +7409,6 @@
       "llm_receptivity": 0.8,
       "action": "fix",
       "pr": null,
-      "score": 0.73,
-      "score_breakdown": {
-        "reach": 0.5,
-        "impact": 0.75,
-        "confidence": 0.94,
-        "effort": 0.65
-      }
-    },
-    {
-      "repo": "keycloak/keycloak",
-      "number": 55287,
-      "title": "Since 26.7.0, the original tab can't continue after the verification email is confirmed in another browser (400 \"Restart login cookie not found\")",
-      "url": "https://github.com/keycloak/keycloak/issues/55287",
-      "created_at": "2026-11-17T17:18:57Z",
-      "labels": [
-        "area/authentication",
-        "kind/bug",
-        "help wanted",
-        "status/auto-expire",
-        "status/auto-bump",
-        "priority/normal",
-        "team/core-authn"
-      ],
-      "language": "Java",
-      "stars": 37982,
-      "comment_count": 4,
-      "age_days": 2,
-      "is_bug": true,
-      "is_feature": false,
-      "category": "general",
-      "surface": "bugfix",
-      "has_contributing": true,
-      "has_ci": true,
-      "llm_receptivity": 0.8,
-      "action": "review",
-      "pr": {
-        "author": {
-          "login": "gdsmith"
-        },
-        "number": 55292,
-        "state": "OPEN",
-        "title": "Restart client-initiated registration after the email is verified in another browser",
-        "url": "https://github.com/keycloak/keycloak/pull/55292"
-      },
       "score": 0.73,
       "score_breakdown": {
         "reach": 0.5,
