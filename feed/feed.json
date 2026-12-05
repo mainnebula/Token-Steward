@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-05T07:12:43Z",
+  "updated_at": "2026-12-05T20:15:32Z",
   "issue_count": 200,
   "languages": [
     "Go",
@@ -2950,6 +2950,46 @@
         "state": "OPEN",
         "title": "fix: prevent panics on malformed parser inputs",
         "url": "https://github.com/aquasecurity/trivy/pull/10978"
+      },
+      "score": 0.74,
+      "score_breakdown": {
+        "reach": 0.6,
+        "impact": 0.75,
+        "confidence": 0.94,
+        "effort": 0.6
+      }
+    },
+    {
+      "repo": "aquasecurity/trivy",
+      "number": 11733,
+      "title": "fix(misconf): skip AZU-0021 for PostgreSQL flexible servers 18 and later",
+      "url": "https://github.com/aquasecurity/trivy/issues/11733",
+      "created_at": "2026-11-24T17:39:35Z",
+      "labels": [
+        "kind/bug",
+        "good first issue",
+        "scan/misconfiguration"
+      ],
+      "language": "Go",
+      "stars": 40043,
+      "comment_count": 5,
+      "age_days": 11,
+      "is_bug": true,
+      "is_feature": false,
+      "category": "general",
+      "surface": "bugfix",
+      "has_contributing": true,
+      "has_ci": true,
+      "llm_receptivity": 0.8,
+      "action": "review",
+      "pr": {
+        "author": {
+          "login": "bryanwahyu"
+        },
+        "number": 675,
+        "state": "OPEN",
+        "title": "fix(AZU-0021): skip PostgreSQL flexible servers 18 and later",
+        "url": "https://github.com/aquasecurity/trivy-checks/pull/675"
       },
       "score": 0.74,
       "score_breakdown": {
@@ -7373,42 +7413,6 @@
         "title": "Allow unsetting optional OID4VCI client scope attributes on edit",
         "url": "https://github.com/keycloak/keycloak/pull/52209"
       },
-      "score": 0.73,
-      "score_breakdown": {
-        "reach": 0.5,
-        "impact": 0.75,
-        "confidence": 0.94,
-        "effort": 0.65
-      }
-    },
-    {
-      "repo": "keycloak/keycloak",
-      "number": 52192,
-      "title": "Combining client x509 cert credentials and JWT Authorization Grants creates audience clash",
-      "url": "https://github.com/keycloak/keycloak/issues/52192",
-      "created_at": "2026-08-28T20:42:51Z",
-      "labels": [
-        "area/oidc",
-        "kind/bug",
-        "help wanted",
-        "priority/low",
-        "status/auto-expire",
-        "status/auto-bump",
-        "team/core-protocols"
-      ],
-      "language": "Java",
-      "stars": 36522,
-      "comment_count": 3,
-      "age_days": 3,
-      "is_bug": true,
-      "is_feature": false,
-      "category": "general",
-      "surface": "bugfix",
-      "has_contributing": true,
-      "has_ci": true,
-      "llm_receptivity": 0.8,
-      "action": "fix",
-      "pr": null,
       "score": 0.73,
       "score_breakdown": {
         "reach": 0.5,
