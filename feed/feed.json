@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T04:37:01Z",
+  "updated_at": "2026-12-20T11:55:05Z",
   "issue_count": 200,
   "languages": [
     "Go",
@@ -3714,6 +3714,49 @@
       }
     },
     {
+      "repo": "homeassistant-ai/ha-mcp",
+      "number": 3463,
+      "title": "[BUG] Blocking-call warnings on every Core shutdown from the bundled runtime's atexit cleanup (native_bundle.py:76)",
+      "url": "https://github.com/homeassistant-ai/ha-mcp/issues/3463",
+      "created_at": "2026-12-20T08:46:09Z",
+      "labels": [
+        "bug",
+        "good first issue",
+        "priority: medium",
+        "ready-to-implement",
+        "issue-analyzed",
+        "runtime-bug"
+      ],
+      "language": "Python",
+      "stars": 8500,
+      "comment_count": 5,
+      "age_days": 0,
+      "is_bug": true,
+      "is_feature": false,
+      "category": "general",
+      "surface": "bugfix",
+      "has_contributing": true,
+      "has_ci": true,
+      "llm_receptivity": 0.75,
+      "action": "review",
+      "pr": {
+        "author": {
+          "login": "shloksangwan"
+        },
+        "number": 3464,
+        "state": "OPEN",
+        "title": "fix(component): clean up the unpacked bundle off the main thread at exit",
+        "url": "https://github.com/homeassistant-ai/ha-mcp/pull/3464"
+      },
+      "score": 0.74,
+      "score_breakdown": {
+        "reach": 0.55,
+        "impact": 0.75,
+        "confidence": 0.93,
+        "effort": 0.65
+      }
+    },
+    {
       "repo": "horizon-rust/horizon",
       "number": 11522,
       "title": "Death message persists on the title screen confirmation screen on the death screen",
@@ -7355,43 +7398,6 @@
       "stars": 34789,
       "comment_count": 4,
       "age_days": 2,
-      "is_bug": true,
-      "is_feature": false,
-      "category": "general",
-      "surface": "bugfix",
-      "has_contributing": true,
-      "has_ci": true,
-      "llm_receptivity": 0.8,
-      "action": "fix",
-      "pr": null,
-      "score": 0.73,
-      "score_breakdown": {
-        "reach": 0.5,
-        "impact": 0.75,
-        "confidence": 0.94,
-        "effort": 0.65
-      }
-    },
-    {
-      "repo": "keycloak/keycloak",
-      "number": 49752,
-      "title": "Firefox stuck on \"Loading the Administration Console\"",
-      "url": "https://github.com/keycloak/keycloak/issues/49752",
-      "created_at": "2026-06-07T14:15:41Z",
-      "labels": [
-        "kind/bug",
-        "area/admin/ui",
-        "help wanted",
-        "team/core-shared",
-        "priority/low",
-        "status/auto-expire",
-        "status/auto-bump",
-        "team/core-protocols"
-      ],
-      "language": "Java",
-      "stars": 34789,
-      "comment_count": 3,
-      "age_days": 1,
       "is_bug": true,
       "is_feature": false,
       "category": "general",
