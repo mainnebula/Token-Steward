@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T22:46:43Z",
+  "updated_at": "2026-12-24T05:44:24Z",
   "issue_count": 200,
   "languages": [
     "Go",
@@ -2843,6 +2843,47 @@
         "impact": 0.75,
         "confidence": 0.94,
         "effort": 0.6
+      }
+    },
+    {
+      "repo": "apache/gravitino",
+      "number": 15960,
+      "title": "[Bug report] Dropping a schema without cascade silently deletes its functions and Semantic Models",
+      "url": "https://github.com/apache/gravitino/issues/15960",
+      "created_at": "2026-12-22T12:08:39Z",
+      "labels": [
+        "bug",
+        "good first issue",
+        "2.0.1",
+        "2.1.0"
+      ],
+      "language": "Java",
+      "stars": 3520,
+      "comment_count": 5,
+      "age_days": 1,
+      "is_bug": true,
+      "is_feature": false,
+      "category": "general",
+      "surface": "bugfix",
+      "has_contributing": true,
+      "has_ci": true,
+      "llm_receptivity": 0.75,
+      "action": "review",
+      "pr": {
+        "author": {
+          "login": "rajumuke-dev"
+        },
+        "number": 15964,
+        "state": "OPEN",
+        "title": "[#15960] fix(core): Refuse non-cascading schema drop when it has functions or semantic models",
+        "url": "https://github.com/apache/gravitino/pull/15964"
+      },
+      "score": 0.74,
+      "score_breakdown": {
+        "reach": 0.55,
+        "impact": 0.75,
+        "confidence": 0.93,
+        "effort": 0.65
       }
     },
     {
@@ -7371,42 +7412,6 @@
         "title": "Resolve realm display name localization placeholders in TOTP issuer name",
         "url": "https://github.com/keycloak/keycloak/pull/48700"
       },
-      "score": 0.73,
-      "score_breakdown": {
-        "reach": 0.5,
-        "impact": 0.75,
-        "confidence": 0.94,
-        "effort": 0.65
-      }
-    },
-    {
-      "repo": "keycloak/keycloak",
-      "number": 49742,
-      "title": "Simplified/ Traditional Chinese is displayed twice in locale selector",
-      "url": "https://github.com/keycloak/keycloak/issues/49742",
-      "created_at": "2026-06-06T03:01:39Z",
-      "labels": [
-        "kind/bug",
-        "area/translations",
-        "help wanted",
-        "team/community",
-        "status/auto-expire",
-        "status/auto-bump",
-        "priority/normal"
-      ],
-      "language": "Java",
-      "stars": 34789,
-      "comment_count": 4,
-      "age_days": 2,
-      "is_bug": true,
-      "is_feature": false,
-      "category": "general",
-      "surface": "bugfix",
-      "has_contributing": true,
-      "has_ci": true,
-      "llm_receptivity": 0.8,
-      "action": "fix",
-      "pr": null,
       "score": 0.73,
       "score_breakdown": {
         "reach": 0.5,
