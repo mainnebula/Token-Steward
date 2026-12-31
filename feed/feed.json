@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-31T05:53:51Z",
+  "updated_at": "2026-12-31T14:13:57Z",
   "issue_count": 200,
   "languages": [
     "Go",
@@ -5107,6 +5107,38 @@
       }
     },
     {
+      "repo": "CursorTouch/Windows-MCP",
+      "number": 923,
+      "title": "[bug] `install --host 0.0.0.0` registers a task whose server refuses to start — install never runs the HTTP auth check",
+      "url": "https://github.com/CursorTouch/Windows-MCP/issues/923",
+      "created_at": "2026-12-31T14:03:06Z",
+      "labels": [
+        "bug",
+        "help wanted",
+        "good first issue"
+      ],
+      "language": "Python",
+      "stars": 13372,
+      "comment_count": 3,
+      "age_days": 0,
+      "is_bug": true,
+      "is_feature": false,
+      "category": "general",
+      "surface": "bugfix",
+      "has_contributing": true,
+      "has_ci": true,
+      "llm_receptivity": 0.8,
+      "action": "fix",
+      "pr": null,
+      "score": 0.73,
+      "score_breakdown": {
+        "reach": 0.5,
+        "impact": 0.75,
+        "confidence": 0.94,
+        "effort": 0.65
+      }
+    },
+    {
       "repo": "GTNewHorizons/GT-New-Horizons-Modpack",
       "number": 25672,
       "title": "Malisis' Doors \"Create door\" button is not showing anywhere, regardless of gamemode or operator status",
@@ -7375,42 +7407,6 @@
         "impact": 0.75,
         "confidence": 0.93,
         "effort": 0.6
-      }
-    },
-    {
-      "repo": "keycloak/keycloak",
-      "number": 46877,
-      "title": "Document / validate config file used .conf extension",
-      "url": "https://github.com/keycloak/keycloak/issues/46877",
-      "created_at": "2026-03-04T16:09:53Z",
-      "labels": [
-        "kind/bug",
-        "help wanted",
-        "team/cloud-native",
-        "team/core-shared",
-        "priority/low",
-        "status/auto-expire",
-        "status/auto-bump"
-      ],
-      "language": "Java",
-      "stars": 33153,
-      "comment_count": 3,
-      "age_days": 1,
-      "is_bug": true,
-      "is_feature": false,
-      "category": "general",
-      "surface": "bugfix",
-      "has_contributing": true,
-      "has_ci": true,
-      "llm_receptivity": 0.8,
-      "action": "fix",
-      "pr": null,
-      "score": 0.73,
-      "score_breakdown": {
-        "reach": 0.5,
-        "impact": 0.75,
-        "confidence": 0.94,
-        "effort": 0.65
       }
     }
   ]
